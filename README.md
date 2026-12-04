@@ -50,7 +50,7 @@ iSnake uses a custom dark interface with rounded elements, custom typography and
 
 ## Building
 
-The project is developed with Kivy and can be packaged as an Android application using APKVolt.
+The project is developed with Kivy and can be packaged as an Android application using [APKVolt](https://github.com/euluann/apkvolt).
 
 ## License
 
